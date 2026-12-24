@@ -1,0 +1,9 @@
+﻿# 运行时生成的本机配置（含 DPAPI 加密的解压密码）与状态/日志，禁止提交
+config.json
+state/
+logs/
+*.new
+probe_test.ps1
+PcGameTool.exe
+PcGameTool/
+Thumbs.db
